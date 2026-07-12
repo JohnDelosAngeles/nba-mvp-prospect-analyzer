@@ -234,17 +234,6 @@ python src/main.py
 
 ## Technical Challenges
 
-Developing this project required solving several real-world data engineering problems, including:
-
-- Scraping both static and dynamically rendered Basketball Reference tables.
-- Flattening complex multi-level HTML table headers.
-- Standardizing inconsistent column names across multiple datasets.
-- Cleaning duplicated table headers.
-- Converting scraped text into numerical data suitable for analysis.
-- Automatically identifying the correct NBA season corresponding to a player's age-22 season.
-
-## Technical Challenges
-
 Developing this project required solving several real-world data engineering and web scraping challenges.
 
 - Some Basketball Reference tables are dynamically rendered, requiring the use of **Playwright** instead of traditional
